@@ -1,0 +1,31 @@
+# 1 
+Discutir as funcionalidades do App
+
+# 2 
+Separar as funcionalidades por importância
+
+# 3 
+Teste de requisitos (suficientes? Necessária?)
+
+# 4
+Desenhar interface de todas as telas do APP - baixa fidelidade
+
+# 5 
+Passar os protótipos de baixa fidelidade para o Photoshop, Illustrator ... - Média fidelidade
+
+# 6 
+Conversar com postos de saúde da região - mostrar protótipos
+
+# 7 
+Atualizar Protótipos
+
+# 8 
+Conversar novamente com os postos da região - Atualizar Protótipos
+
+# 9 
+Programar
+
+ 
+
+
+
