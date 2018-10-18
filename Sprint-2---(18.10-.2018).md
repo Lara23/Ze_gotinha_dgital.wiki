@@ -1,10 +1,7 @@
 # Tarefa pra próxima semana (25/10/2018):
-## 1 
-Protótipos Média Fidelidade - Leonan e Isabela
-## 2 
-API Google Maps - Lara 
-## 3 
-Ligar nos postos - Gabryella e João
+## 1 Protótipos Média Fidelidade - Leonan e Isabela
+## 2 API Google Maps - Lara 
+## 3 Ligar nos postos - Gabryella e João
 
 # Resultado tópico 2:
 ## - 1º : formulário de cadastro 
