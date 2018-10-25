@@ -7,8 +7,8 @@
 
 # Tópico 5 (Passar os protótipos de baixa fidelidade para o Photoshop, Illustrator ... - Média fidelidade):
 ## Estado: 
-Faze final;
+Fase final;
 
-## À Faser:
+## À Fazer:
 -Cadastro de vacina;
 -Finalizar tela de cadastro e login
