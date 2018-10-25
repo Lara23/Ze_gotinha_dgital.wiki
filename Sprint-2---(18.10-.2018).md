@@ -3,7 +3,7 @@
 ## 2) API Google Maps - Lara 
 ## 3) Ligar nos postos - Gabryella e João
 
-# Resultado tópico 2(Separar as funcionalidades por importância):
+# Resultado - tópico 2(Separar as funcionalidades por importância):
 ## - 1º : formulário de cadastro 
 	- lista de vacinas pra marcar e opção outros.
 ## - 2º : notificações
