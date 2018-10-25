@@ -23,7 +23,7 @@ Atualizar Protótipos
 Conversar novamente com os postos da região - Atualizar Protótipos
 
 # 9 
-Programar
+Decidir quais telas programar
 
  
 
