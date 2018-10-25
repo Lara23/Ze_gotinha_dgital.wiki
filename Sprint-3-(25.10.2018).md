@@ -1,4 +1,4 @@
-# Tarefa pra próxima semana (01/11/2018) Resultado - tópico 9(Decidir quais telas programar):
+# Tarefa pra próxima semana (01/11/2018):
 ## 1) Terminar protótipos Média Fidelidade - Leonan
 ## 2) Criar tela de localização - Lara
 ## 3) Ligar nos postos - Gabryella e João
