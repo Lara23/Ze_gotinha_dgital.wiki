@@ -9,6 +9,6 @@
 ## Estado: 
 Faze final;
 
-## À Fazer:
+## À Faser:
 -Cadastro de vacina;
 -Finalizar tela de cadastro e login
