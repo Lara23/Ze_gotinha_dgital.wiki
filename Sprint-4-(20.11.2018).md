@@ -6,9 +6,9 @@
 ### (MÁXIMA IMPORTÂNCIA)
 
 ## 3) Passar informações dos postos para Leonan terminar os protótipos - Gabryella e João 
-###(MÁXIMA IMPORTÂNCIA)
+### (MÁXIMA IMPORTÂNCIA)
 
 ## 4) Criar tela de vacinas tomadas - Isabela  
-###(MÁXIMA IMPORTÂNCIA)
+### (MÁXIMA IMPORTÂNCIA)
 
 ## 5) Pesquisar sobre fire base ou outros frame - João 
