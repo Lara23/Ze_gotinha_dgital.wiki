@@ -3,12 +3,12 @@
 
 ## 2) Desenvolver mais a tela de localização - Lara (iniciado) 
 
-### ^^ (MÁXIMA IMPORTÂNCIA)
+### ^ (MÁXIMA IMPORTÂNCIA)
 
 ## 3) Passar informações dos postos para Leonan terminar os protótipos - Gabryella e João 
-### ^^ (MÁXIMA IMPORTÂNCIA)
+### ^ (MÁXIMA IMPORTÂNCIA)
 
 ## 4) Iniciar tela de vacinas tomadas - Isabela  
-### ^^ (MÁXIMA IMPORTÂNCIA)
+### ^ (MÁXIMA IMPORTÂNCIA)
 
 ## 5) Pesquisar sobre fire base ou outros frame - João 
