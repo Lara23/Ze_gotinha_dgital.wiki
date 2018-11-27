@@ -1,4 +1,4 @@
-# Tarefa para semana - até (25/11/2018):
+# Tarefa para semana - até (01/11/2018):
 ## 1) Terminar protótipos Média Fidelidade - Leonan 
 
 ## 2) Desenvolver mais a tela de localização - Lara (em processo) 
