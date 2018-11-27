@@ -14,5 +14,5 @@
 ## 5) Pesquisar sobre fire base ou outros frame - João 
 
 # Resultado - tópico 9(Decidir quais telas programar):
-## Inicialmente decidiu-se por programar todas as telas (aproximadamente 10),
-mas pelo tempo, mudou para as 2 telas principais (vacinas e localização) e talvez tela de login e cadastro 
+Inicialmente decidiu-se por programar todas as telas (aproximadamente 10),
+## mas pelo tempo, mudou para as 2 telas principais (vacinas e localização) e talvez tela de login e cadastro 
