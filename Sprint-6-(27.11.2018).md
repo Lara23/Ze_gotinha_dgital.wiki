@@ -2,10 +2,13 @@
 ## 1) Terminar protótipos Média Fidelidade - Leonan 
 
 ## 2) Desenvolver mais a tela de localização - Lara (em processo) 
+- Criar documento json com a informações dos postos
 
 ### ^ (MÁXIMA IMPORTÂNCIA)
 
 ## 3) Passar informações dos postos para Leonan terminar os protótipos - Gabryella e João 
+- Principais informações : Nome; Que horas abre e fecha; localização; que vacinas oferece 
+
 ### ^ (MÁXIMA IMPORTÂNCIA)
 
 ## 4) Iniciar tela de vacinas tomadas - Isabela  
