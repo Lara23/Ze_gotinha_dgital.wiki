@@ -1,5 +1,6 @@
 # Tarefa para semana - até (01/11/2018):
 ## 1) Terminar protótipos Média Fidelidade - Leonan 
+- necessário informações dos postos
 
 ## 2) Desenvolver mais a tela de localização - Lara (em processo) 
 ## 3) Criar documento json com a informações dos postos - Lara
