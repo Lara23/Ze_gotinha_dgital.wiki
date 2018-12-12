@@ -1,30 +1,29 @@
 # 1 
-Discutir as funcionalidades do App
+**Discutir as funcionalidades do App**
 
 # 2 
-Separar as funcionalidades por importância
+**Separar as funcionalidades por importância**
 
 # 3 
 Teste de requisitos (suficientes? Necessária?)
 
 # 4
-Desenhar interface de todas as telas do APP - baixa fidelidade
+**Desenhar interface de todas as telas do APP - baixa fidelidade**
 
 # 5 
-Passar os protótipos de baixa fidelidade para o Photoshop, Illustrator ... - Média fidelidade
+**Passar os protótipos de baixa fidelidade para o Photoshop, Illustrator ... - Média fidelidade**
 
 # 6 
 Conversar com postos de saúde da região - mostrar protótipos
 
 # 7 
-Atualizar Protótipos
+**Atualizar Protótipos**
 
 # 8 
 Conversar novamente com os postos da região - Atualizar Protótipos
 
 # 9 
-Decidir quais telas programar
-
+**Decidir quais telas programar**
 
 # 10
 Instalar emulador
@@ -38,5 +37,8 @@ programar lista da tela de localização
 # 12
 programar lista de vacinas
 
+# 13
+Testar telas
 
-
+# 14
+Juntar telas e testar o fluxo de uma tela para outra
