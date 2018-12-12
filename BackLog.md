@@ -29,10 +29,10 @@ Conversar novamente com os postos da região - Atualizar Protótipos
 Instalar emulador
  
 # 11
-programar header do app
+**programar header do app**
 
 # 12
-programar lista da tela de localização
+**programar lista da tela de localização**
 
 # 12
 programar lista de vacinas
