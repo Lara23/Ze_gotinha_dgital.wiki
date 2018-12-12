@@ -3,10 +3,9 @@
 ## 1) Rodar Emulador no computador 
 ### ^ (MÁXIMA IMPORTÂNCIA)
 
-## 3) Desenvolver mais telas
+## 3) Testar tela localização, desenvolver a outra tela
 
-## 4) Criar documento json com a informações dos postos - Lara
-
-## 5) Passar informações dos postos para Leonan terminar os protótipos - Gabryella e João 
+## 4) Passar informações dos postos para Leonan terminar os protótipos - Gabryella e João 
 - Principais informações : Nome; Que horas abre e fecha; localização; que vacinas oferece 
 
+## 5) Criar documento json com a informações dos postos - Lara
