@@ -1,5 +1,6 @@
 # 1 
 **Discutir as funcionalidades do App**
+![feito](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPpz1zL80nPTrTjNY7GPKqc3wpDX96YjBk747I4EwSFFlJK5wOdg)
 
 # 2 
 **Separar as funcionalidades por importância**
