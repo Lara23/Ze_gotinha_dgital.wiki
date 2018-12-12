@@ -5,7 +5,7 @@
 
 ### ^ (MÁXIMA IMPORTÂNCIA)
 
-## 4) Passar informações dos postos para Leonan terminar os protótipos - Gabryella e João 
+## 4) Passar informações dos postos para Lara - Gabryella e João 
 - Principais informações : Nome; Que horas abre e fecha; localização; que vacinas oferece 
 
 ### ^ (MÁXIMA IMPORTÂNCIA)
