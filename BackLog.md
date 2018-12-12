@@ -25,7 +25,18 @@ Conversar novamente com os postos da região - Atualizar Protótipos
 # 9 
 Decidir quais telas programar
 
+
+# 10
+Instalar emulador
  
+# 11
+programar header do app
+
+# 12
+programar lista da tela de localização
+
+# 12
+programar lista de vacinas
 
 
 
