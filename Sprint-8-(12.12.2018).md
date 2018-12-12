@@ -3,7 +3,7 @@
 ## 1) Rodar Emulador no computador 
 ### ^ (MÁXIMA IMPORTÂNCIA)
 
-## 3) Testar tela localização, desenvolver a outra tela
+## 3) Testar tela localização e desenvolver a outra tela
 
 ## 4) Passar informações dos postos para Leonan terminar os protótipos - Gabryella e João 
 - Principais informações : Nome; Que horas abre e fecha; localização; que vacinas oferece 
